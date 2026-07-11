@@ -10,5 +10,7 @@
 :computer: **estudiante de fundamentos de programación**  
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-[youtube]: https://www.youtube.com/c/elabvaleriahernandez-max  
-[instagram]: https://www.instagram.com/elabvaleriahernandez-max
+[youtube]: https://www.youtube.com/c/elabvaleriahernandez-max/>
+  </p>
+  <p>  [instagram]: https://www.instagram.com/elabvaleriahernandez-max/> 
+</p>
