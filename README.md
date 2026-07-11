@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy valeria hernandez </h1>
-<h3 align="center">soy una estudiante mostrando sus trabajos hechos en clase.</h3>
+<h3 align="center">una estudiante mostrando sus trabajos hechos en clase.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=juandgo&label=Profile%20views&color=0e75b6&style=flat" alt="juandgo" /> </p>
 
